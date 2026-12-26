@@ -24,6 +24,8 @@ void setup() {
 }
 
 void loop() {
+  device.processUDP();
+
   if (irrecv.decode(&results)){
     Serial.println("--- DATA RECIEVED ---");
     Serial.println("+ Meta +");

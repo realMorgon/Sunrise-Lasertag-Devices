@@ -64,6 +64,8 @@ void setup() {
 }
 
 void loop() {
+  device.processUDP();
+  
   if (digitalRead(TRIGGER_PIN) == LOW) {
     Serial.println("--- Trigger pressed ---");
     shoot(device.getID());
